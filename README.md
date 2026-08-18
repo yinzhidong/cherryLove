@@ -1,3 +1,6 @@
+
+
+
 # cherryLove
 ------
 这是一个将网络上的html5动态樱花飘落的模版，进行改动的小demo。当初将它改造，是用来送给女朋友的^_^...
@@ -16,7 +19,7 @@
 
 ### 引入第三方库，使用了textillate。一个jQuery和css3文字动画特效库
 ![library](https://github.com/yinzhidong/cherryLove/blob/master/notice/use%20library.png)
-详细研究，可以参考[chttp://textillate.js.org/](http://textillate.js.org/)官网
+详细研究，可以参考[http://textillate.js.org/](http://textillate.js.org/)官网
 
 
 ### 自己写的代码
